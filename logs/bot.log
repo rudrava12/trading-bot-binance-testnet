@@ -1,0 +1,14 @@
+2026-02-04 00:33:54,221 - INFO - Binance Futures Testnet client initialized
+2026-02-04 00:33:54,223 - INFO - Placing MARKET order: BTCUSDT, BUY, 0.01
+2026-02-04 00:33:55,345 - ERROR - Market order failed: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-02-04 00:33:55,345 - ERROR - Execution failed: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-02-04 00:37:34,794 - INFO - Binance Futures Testnet client initialized with time sync
+2026-02-04 00:37:34,796 - INFO - Placing MARKET order: BTCUSDT, BUY, 0.01
+2026-02-04 00:37:35,714 - INFO - Market order response: {'orderId': 12098742914, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ861511af49c9800d50bbe3', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770145653053}
+2026-02-04 00:37:54,149 - INFO - Binance Futures Testnet client initialized with time sync
+2026-02-04 00:37:54,151 - INFO - Placing LIMIT order: BTCUSDT, SELL, 0.01, price=50000.0
+2026-02-04 00:37:55,334 - ERROR - Limit order failed: APIError(code=-4024): Limit price can't be lower than 69739.22.
+2026-02-04 00:37:55,334 - ERROR - Execution failed: APIError(code=-4024): Limit price can't be lower than 69739.22.
+2026-02-04 00:39:58,875 - INFO - Binance Futures Testnet client initialized with time sync
+2026-02-04 00:39:58,876 - INFO - Placing LIMIT order: BTCUSDT, SELL, 0.01, price=75000.0
+2026-02-04 00:39:59,858 - INFO - Limit order response: {'orderId': 12098761013, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ897347dc2db255a96da2e1', 'price': '75000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770145797238}
